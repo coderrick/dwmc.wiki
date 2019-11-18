@@ -1,8 +1,4 @@
-<style>
-h1{
-color: red;
-}
-</style>
+
 
 <h1>Welcome to the dwmc wiki!</h1>
 
